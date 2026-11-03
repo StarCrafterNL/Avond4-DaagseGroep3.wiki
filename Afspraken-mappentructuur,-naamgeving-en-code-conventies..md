@@ -9,9 +9,13 @@ Frontend:
 Gebruik .scss bestanden voor jouw opmaak en importeer deze in de main.scss.
 
 Code conventies:
-Frontend:
-Gebruik BEM 
 
+Frontend:
+HTML/SCSS: lowercase - zie [BEM tutorial](https://andrew-barnes.medium.com/bem-and-sass-a-perfect-match-5e48d9bc3894) voor hoe het in elkaar zit.
+
+Javascript: camelCase - ES6 syntax en zie [Javascript guidelines](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Code_style_guide/JavaScript#operators) 
+
+React: zie [Rules of React](https://react.dev/reference/rules)
 
 Backend:
 
