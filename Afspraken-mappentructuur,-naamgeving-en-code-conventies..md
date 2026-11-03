@@ -22,6 +22,7 @@ Backend:
 C#: camelCase - zie [C# conventies](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
 
 SQL: lowercase - zie [SQL conventies](https://www.sqlstyle.guide/)
+
 Git:
 - Maak een branch aan met een voorvoegsel om het doel van de aangemaakte branch te verduidelijken.
 - Houd het kort, en maak gebruik van een `-` om woorden op te splitsen voor leesbaarheid.
