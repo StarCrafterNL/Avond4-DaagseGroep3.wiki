@@ -15,7 +15,7 @@ HTML/SCSS: lowercase - zie [BEM tutorial](https://andrew-barnes.medium.com/bem-a
 
 Javascript: camelCase - ES6 syntax en zie [Javascript guidelines](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Code_style_guide/JavaScript#operators) 
 
-React: zie [Rules of React](https://react.dev/reference/rules)
+React: PascalCase voor componenten, camelCase voor Javascript/React functies, UPPER_SNAKE_CASE voor globale constanten en kebab-case voor bestands- en folderbenaming. Zie [Rules of React](https://react.dev/reference/rules)
 
 Backend:
 
