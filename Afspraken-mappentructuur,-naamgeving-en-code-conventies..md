@@ -1,31 +1,88 @@
-Mappenstructuur:
-- .html -> src/pages hierin horen alle websitepagina's te staan.
-- .scss / .css -> css folder voor alle opmaak van de website.
-- .js -> Services folder voor alle scripts.
-- src/images -> voor alle foto's en PDF's.
-- MVC -> Models in de Models folder, Views in de Views folder en Controllers in de Controllers folder.
+# Projectrichtlijnen
 
-Frontend:
-Gebruik .scss bestanden voor jouw opmaak en importeer deze in de main.scss.
+## Mappenstructuur
 
-Code conventies:
+| Bestandstype | Locatie | Doel |
+|---|---|---|
+| `.html` | `src/pages` | Alle websitepagina's |
+| `.scss` / `.css` | `css` | Alle opmaak van de website |
+| `.js` | `Services` | Alle scripts |
+| Foto's en PDF's | `src/images` | Afbeeldingen en documenten |
 
-Frontend:
-HTML/SCSS: lowercase - zie [BEM tutorial](https://andrew-barnes.medium.com/bem-and-sass-a-perfect-match-5e48d9bc3894) voor hoe het in elkaar zit.
+### MVC
 
-Javascript: camelCase - ES6 syntax en zie [Javascript guidelines](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Code_style_guide/JavaScript#operators) 
+| Onderdeel | Map |
+|---|---|
+| Models | `Models` |
+| Views | `Views` |
+| Controllers | `Controllers` |
 
-React: PascalCase voor componenten, camelCase voor Javascript/React functies, UPPER_SNAKE_CASE voor globale constanten en kebab-case voor bestands- en folderbenaming. Zie [Rules of React](https://react.dev/reference/rules)
+---
 
-Backend:
+## Frontend
 
-C#: camelCase - zie [C# conventies](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
+Gebruik `.scss`-bestanden voor je opmaak en importeer deze in `main.scss`.
 
-SQL: lowercase - zie [SQL conventies](https://www.sqlstyle.guide/)
+---
 
-Git:
-- Maak een branch aan met een voorvoegsel om het doel van de aangemaakte branch te verduidelijken.
-- Houd het kort, en maak gebruik van een `-` om woorden op te splitsen voor leesbaarheid.
-- Maak zinnige / begrijpbare commits, zodat het meteen overzichtelijk is wat je hebt aangepast aan je code. Gebruik het volgende template voor het schrijven van jouw commits: begin met "voeg toe, pas aan, fix of verwijder" voor wat je hebt gedaan en maak frequente commits als je iets heb gefixt zodat je niet een te grote commit message stuurt.
+## Code conventies
 
-Voorbeeld: `feature/user-authentication bugfix/fix-login-error hotfix/urgent-patch-crash design/update-navbar refactor/remove-unused-code test/add-unit-tests doc/update-readme`
+### Frontend
+
+| Taal | Conventie | Naslag |
+|---|---|---|
+| HTML / SCSS | `lowercase` | [BEM tutorial](https://andrew-barnes.medium.com/bem-and-sass-a-perfect-match-5e48d9bc3894) |
+| JavaScript | `camelCase`, ES6-syntax | [JavaScript guidelines](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Code_style_guide/JavaScript#operators) |
+
+### React
+
+| Wat | Conventie |
+|---|---|
+| Componenten | `PascalCase` |
+| JavaScript- / React-functies | `camelCase` |
+| Globale constanten | `UPPER_SNAKE_CASE` |
+| Bestands- en foldernamen | `kebab-case` |
+
+Zie [Rules of React](https://react.dev/reference/rules).
+
+### Backend
+
+| Taal | Conventie | Naslag |
+|---|---|---|
+| C# | `camelCase` | [C# conventies](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions) |
+| SQL | `lowercase` | [SQL conventies](https://www.sqlstyle.guide/) |
+
+---
+
+## Git
+
+### Branches
+
+- Maak een branch aan met een **voorvoegsel** dat het doel van de branch verduidelijkt.
+- Houd de naam kort en splits woorden met een `-` voor leesbaarheid.
+
+| Voorvoegsel | Gebruik | Voorbeeld |
+|---|---|---|
+| `feature/` | Nieuwe functionaliteit | `feature/user-authentication` |
+| `bugfix/` | Een bug oplossen | `bugfix/fix-login-error` |
+| `hotfix/` | Dringende reparatie | `hotfix/urgent-patch-crash` |
+| `design/` | Aanpassing aan opmaak | `design/update-navbar` |
+| `refactor/` | Code opschonen | `refactor/remove-unused-code` |
+| `test/` | Tests toevoegen of aanpassen | `test/add-unit-tests` |
+| `doc/` | Documentatie | `doc/update-readme` |
+
+### Commits
+
+Maak zinnige, begrijpelijke commits, zodat meteen duidelijk is wat je hebt aangepast.
+
+- Begin met een van deze werkwoorden: **voeg toe**, **pas aan**, **fix** of **verwijder**.
+- Maak **frequente, kleine commits** (bijvoorbeeld direct na een fix), zodat een commit niet te groot wordt.
+
+**Voorbeelden**
+
+```text
+voeg toe: bevestigingsvenster bij het verwijderen van een taak
+fix: deadline bleef leeg bij maanden met één cijfer
+pas aan: kleur van de navigatiebalk
+verwijder: ongebruikte functie getOldTasks
+```
