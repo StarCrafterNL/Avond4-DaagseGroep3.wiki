@@ -4,10 +4,10 @@
 
 | Bestandstype | Locatie | Doel |
 |---|---|---|
-| `.html` | `src/pages` | Alle websitepagina's |
+| `.html` | `clientapp/src/pages` | Alle websitepagina's |
 | `.scss` / `.css` | `css` | Alle opmaak van de website |
 | `.js` | `Services` | Alle scripts |
-| Foto's en PDF's | `src/images` | Afbeeldingen en documenten |
+| Foto's en PDF's | `clientapp/src/images` | Afbeeldingen en documenten |
 
 ### MVC
 
@@ -50,7 +50,6 @@ Zie [Rules of React](https://react.dev/reference/rules).
 | Taal | Conventie | Naslag |
 |---|---|---|
 | C# | `camelCase` | [C# conventies](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions) |
----
 
 ### Database
 
