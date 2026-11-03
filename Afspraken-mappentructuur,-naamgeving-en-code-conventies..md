@@ -50,8 +50,13 @@ Zie [Rules of React](https://react.dev/reference/rules).
 | Taal | Conventie | Naslag |
 |---|---|---|
 | C# | `camelCase` | [C# conventies](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions) |
-| SQL | `lowercase` | [SQL conventies](https://www.sqlstyle.guide/) |
+---
 
+### Database
+
+| Taal | Conventie | Naslag |
+|---|---|---|
+| SQL | `lowercase` | [SQL conventies](https://www.sqlstyle.guide/) |
 ---
 
 ## Git
