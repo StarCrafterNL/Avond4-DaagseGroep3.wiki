@@ -19,10 +19,11 @@ React: zie [Rules of React](https://react.dev/reference/rules)
 
 Backend:
 
+C#: camelCase - zie [C# conventies](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
+
 Git:
 - Maak een branch aan met een voorvoegsel om het doel van de aangemaakte branch te verduidelijken.
 - Houd het kort, en maak gebruik van `-` om woorden op te splitsen voor leesbaarheid.
+- Maak zinnige / begrijpbare commits, zodat het meteen overzichtelijk is wat je hebt aangepast aan je code. Gebruik het volgende template voor het schrijven van jouw commits: begin met "voeg toe, pas aan, fix of verwijder" voor wat je hebt gedaan en maak frequente commits als je iets heb gefixt zodat je niet een te grote commit message stuurt.
 
 Voorbeeld: `feature/user-authentication bugfix/fix-login-error hotfix/urgent-patch-crash design/update-navbar refactor/remove-unused-code test/add-unit-tests doc/update-readme`
-
-- Maak zinnige / begrijpbare commits, zodat het meteen overzichtelijk is wat je hebt aangepast aan je code. Gebruik het volgende template voor het schrijven van jouw commits: begin met "voeg toe, pas aan, fix of verwijder" voor wat je hebt gedaan en maak frequente commits als je iets heb gefixt zodat je niet een te grote commit message stuurt.
