@@ -62,6 +62,7 @@ Zie [Rules of React](https://react.dev/reference/rules).
 
 ### Branches
 
+- Werk nooit in de main branch zelf, maak een nieuwe aan voor stabiele versies van de main.
 - Maak een branch aan met een **voorvoegsel** dat het doel van de branch verduidelijkt.
 - Houd de naam kort en splits woorden met een `-` voor leesbaarheid.
 
