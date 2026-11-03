@@ -77,8 +77,7 @@ Zie [Rules of React](https://react.dev/reference/rules).
 
 ### Commits
 
-Maak zinnige, begrijpelijke commits, zodat meteen duidelijk is wat je hebt aangepast.
-
+- Maak zinnige, begrijpelijke commits, zodat meteen duidelijk is wat je hebt aangepast.
 - Begin met een van deze werkwoorden: **voeg toe**, **pas aan**, **fix** of **verwijder**.
 - Maak **frequente, kleine commits** (bijvoorbeeld direct na een fix), zodat een commit niet te groot wordt.
 
