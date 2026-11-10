@@ -21,7 +21,31 @@
 
 ## Frontend
 
-Gebruik `.scss`-bestanden voor je opmaak en importeer deze in `main.scss`.
+### Opmaak met SCSS
+
+- Gebruik `.scss`-bestanden voor je opmaak, geen losse `.css`-bestanden.
+- Importeer elk bestand in `main.scss`. Alleen `main.scss` wordt in de HTML gelinkt.
+- Maak per onderdeel of pagina een eigen bestand, zodat teamgenoten niet in dezelfde file werken.
+- Begin de bestandsnaam van een partial met een underscore, bijvoorbeeld `_navbar.scss`.
+
+### Naamgeving (BEM)
+
+Gebruik `blok__element--modifier`, allemaal in lowercase.
+
+| Onderdeel | Voorbeeld |
+|---|---|
+| Blok | `.card` |
+| Element | `.card__title` |
+| Modifier | `.card--highlighted` |
+
+### Afspraken
+
+- Zet kleuren, lettertypen en afstanden in variabelen (`_variables.scss`), niet los in de code.
+- Gebruik geen inline `style="..."` in de HTML.
+- Gebruik klassen om te stylen, geen id's.
+- Beperk nesting tot maximaal 3 niveaus, anders wordt de CSS moeilijk te lezen.
+- Schrijf HTML semantisch (`header`, `nav`, `main`, `section`, `footer`) en geef afbeeldingen een `alt`-tekst.
+- Test de pagina op mobiel en desktop.
 
 ---
 
