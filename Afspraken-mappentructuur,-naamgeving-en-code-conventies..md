@@ -28,6 +28,22 @@
 - Maak per onderdeel of pagina een eigen bestand, zodat teamgenoten niet in dezelfde file werken.
 - Begin de bestandsnaam van een partial met een underscore, bijvoorbeeld `_navbar.scss`.
 
+### Opbouw van de `css`-map
+
+```text
+css/
+├── main.scss <- importeert alle andere bestanden
+├── _variables.scss <- kleuren, lettertypen, spacing
+├── _base.scss <- reset en standaardstyling (body, h1, a)
+├── components/ <- herbruikbare onderdelen
+│   ├── _navbar.scss
+│   ├── _button.scss
+│   └── _card.scss
+└── pages/ <- opmaak die bij 1 pagina hoort
+    ├── _home.scss
+    └── _routes.scss
+```
+
 ### Naamgeving (BEM)
 
 Gebruik `blok__element--modifier`, allemaal in lowercase.
