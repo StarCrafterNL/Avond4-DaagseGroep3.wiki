@@ -135,4 +135,5 @@ verwijder: ongebruikte functie getOldTasks
 
 - Voordat een pull request wordt aangemaakt, wordt er eerst van de main gepulld naar de branch waaruit de pull request wordt aangemaakt.
 - Een pull request wordt aangemaakt als een user story voldoet aan de DoR en DoD.
-- Een pull request mag pas gemerged worden als minimaal 2 personen hiernaar 
+- Een pull request mag pas gemerged worden als minimaal 2 personen hiernaar hebben gekeken.
+- Wanneer er aanpassingen nodig zijn, dan wordt dit als commentaar toegevoegd in de pull request. Zo niet, dan iets als `LGTM` of een `👍` is zodoende, zolang het duidelijk is dat diegene het goed vindt.
