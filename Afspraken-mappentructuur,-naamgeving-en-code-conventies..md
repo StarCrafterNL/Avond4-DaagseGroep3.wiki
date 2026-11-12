@@ -130,3 +130,9 @@ fix: deadline bleef leeg bij maanden met één cijfer
 pas aan: kleur van de navigatiebalk
 verwijder: ongebruikte functie getOldTasks
 ```
+
+### Pull requests
+
+- Voordat een pull request wordt aangemaakt, wordt er eerst van de main gepulld naar de branch waaruit de pull request wordt aangemaakt.
+- Een pull request wordt aangemaakt als een user story voldoet aan de DoR en DoD.
+- Een pull request mag pas gemerged worden als minimaal 2 personen hiernaar 
